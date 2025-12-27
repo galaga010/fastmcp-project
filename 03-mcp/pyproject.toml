@@ -1,0 +1,11 @@
+[project]
+name = "03-mcp-homework"
+version = "0.1.0"
+description = "Documentation search MCP server - Context7 clone for DataTalks AI Dev Tools Zoomcamp"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=2.14.1",
+    "minsearch",
+    "requests",
+]
